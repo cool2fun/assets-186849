@@ -1,0 +1,69 @@
+{
+  "version": 2,
+  "game": "rooftop-snipers",
+  "generatedAt": "2026-07-13T06:46:48.282Z",
+  "chunkSize": 19922944,
+  "assets": {
+    "Build/rooftop-snipers.data.unityweb": {
+      "kind": "data",
+      "mime": "application/octet-stream",
+      "size": 5042084,
+      "sha256": "77a822c44755fe6cd438dd25a212160fc28ce1077271cd067f89061197eff828",
+      "sourceCompression": "gzip",
+      "chunks": [
+        {
+          "path": "_unity_chunks/data-77a822c44755fe6c/part-000.bin",
+          "size": 5042084,
+          "sha256": "77a822c44755fe6cd438dd25a212160fc28ce1077271cd067f89061197eff828"
+        }
+      ]
+    },
+    "Build/rooftop-snipers.asm.code.unityweb": {
+      "kind": "framework",
+      "mime": "application/javascript; charset=utf-8",
+      "size": 22600486,
+      "sha256": "c3a1667474d694d8e477bf16d2befa535a2948c667088f51c4db3f579c5faa4a",
+      "sourceCompression": "gzip",
+      "chunks": [
+        {
+          "path": "_unity_chunks/framework-c3a1667474d694d8/part-000.bin",
+          "size": 19922944,
+          "sha256": "3561187666f7be49167b74f8771196416b9a6b42af1c57bd494996108e8d4fc5"
+        },
+        {
+          "path": "_unity_chunks/framework-c3a1667474d694d8/part-001.bin",
+          "size": 2677542,
+          "sha256": "2823b009509beac9c30ed39b818f3e066b3a19d3f753973efcec62b7cc7ff7d6"
+        }
+      ]
+    },
+    "Build/rooftop-snipers.asm.framework.unityweb": {
+      "kind": "framework",
+      "mime": "application/javascript; charset=utf-8",
+      "size": 417801,
+      "sha256": "4d62cf62def703574ab943a4940884b3d82591082d8a01b79f2e8d2fdaa1b893",
+      "sourceCompression": "gzip",
+      "chunks": [
+        {
+          "path": "_unity_chunks/framework-4d62cf62def70357/part-000.bin",
+          "size": 417801,
+          "sha256": "4d62cf62def703574ab943a4940884b3d82591082d8a01b79f2e8d2fdaa1b893"
+        }
+      ]
+    },
+    "Build/rooftop-snipers.asm.memory.unityweb": {
+      "kind": "memory",
+      "mime": "application/octet-stream",
+      "size": 1182759,
+      "sha256": "79d548f35be842eba2560117d417589b2606b5464f5c2054f0e87bf60cdf5b30",
+      "sourceCompression": "gzip",
+      "chunks": [
+        {
+          "path": "_unity_chunks/memory-79d548f35be842eb/part-000.bin",
+          "size": 1182759,
+          "sha256": "79d548f35be842eba2560117d417589b2606b5464f5c2054f0e87bf60cdf5b30"
+        }
+      ]
+    }
+  }
+}
